@@ -4,457 +4,752 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Satvika Tumula | AI & ML Portfolio</title>
-<meta name="description" content="Portfolio of Satvika Tumula, AI and Machine Learning student.">
+<title>Tumula Satvika | AI & ML Portfolio</title>
+
 <style>
 :root {
-  --navy: #10213b;
-  --blue: #3478e5;
-  --light: #f5f8fd;
-  --white: #ffffff;
-  --text: #243247;
+  --navy: #142b4a;
+  --blue: #2878d0;
+  --pale: #eaf3ff;
+  --ink: #182536;
   --muted: #64748b;
-  --border: #e4eaf2;
+  --line: #e5eaf1;
+  --white: #ffffff;
 }
-* { margin:0; padding:0; box-sizing:border-box; }
-html { scroll-behavior:smooth; scroll-padding-top:85px; }
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
 body {
   font-family: Inter, "Segoe UI", Arial, sans-serif;
-  background:var(--white);
-  color:var(--text);
-  line-height:1.7;
+  color: var(--ink);
+  line-height: 1.7;
+  background: white;
 }
-a { text-decoration:none; color:inherit; }
-.wrap { width:min(1100px, 90%); margin:auto; }
+
+a { text-decoration: none; color: inherit; }
+
+.wrap {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+/* NAVIGATION */
+
 header {
-  position:sticky; top:0; z-index:100;
-  background:rgba(255,255,255,.96);
-  border-bottom:1px solid var(--border);
-  backdrop-filter:blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
 }
+
 nav {
-  min-height:72px; display:flex;
-  justify-content:space-between; align-items:center;
-  gap:20px;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
 }
-.brand { font-size:19px; font-weight:800; color:var(--navy); }
-.brand span { color:var(--blue); }
-.navlinks { display:flex; gap:22px; align-items:center; }
-.navlinks a { font-size:13px; color:var(--muted); font-weight:600; }
-.navlinks a:hover { color:var(--blue); }
-.menu { display:none; }
+
+.brand {
+  font-size: 17px;
+  font-weight: 850;
+  letter-spacing: .5px;
+  color: var(--navy);
+}
+
+.links {
+  display: flex;
+  gap: 22px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.links a:hover { color: var(--blue); }
+
+/* HERO */
+
 .hero {
-  background:linear-gradient(120deg,#f5f8ff,#fff 70%);
-  padding:95px 0 85px;
+  background: linear-gradient(125deg,#edf5ff,#ffffff 65%,#eaf3ff);
+  padding: 95px 0;
+  min-height: 570px;
+  display: flex;
+  align-items: center;
 }
-.hero-grid {
-  display:grid; grid-template-columns:1.5fr .8fr;
-  align-items:center; gap:65px;
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1.4fr .6fr;
+  gap: 60px;
+  align-items: center;
 }
-.eyebrow {
-  color:var(--blue); font-size:12px; font-weight:800;
-  letter-spacing:2px; text-transform:uppercase;
+
+.pill {
+  display: inline-block;
+  background: #dcecff;
+  color: #24588f;
+  padding: 7px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
 }
-.hero h1 {
-  font-size:clamp(42px,6vw,68px);
-  line-height:1.12; color:var(--navy);
-  margin:17px 0;
+
+h1 {
+  font-size: clamp(48px,7vw,76px);
+  line-height: 1.05;
+  letter-spacing: -3px;
+  color: var(--navy);
+  margin: 24px 0 12px;
 }
-.hero h1 span { color:var(--blue); }
-.role { font-size:18px; font-weight:700; margin-bottom:15px; }
-.intro { max-width:610px; color:var(--muted); font-size:16px; }
-.actions { display:flex; gap:13px; flex-wrap:wrap; margin-top:28px; }
+
+h1 span { color: var(--blue); }
+
+.role {
+  font-weight: 750;
+  color: #344a64;
+  font-size: 16px;
+}
+
+.intro {
+  color: var(--muted);
+  max-width: 620px;
+  margin: 20px 0 28px;
+  font-size: 15px;
+}
+
 .btn {
-  display:inline-flex; justify-content:center; align-items:center;
-  padding:12px 21px; border-radius:7px;
-  font-size:13px; font-weight:700; transition:.2s;
+  display: inline-block;
+  padding: 12px 19px;
+  border-radius: 9px;
+  font-weight: 700;
+  font-size: 13px;
+  margin: 5px 5px 5px 0;
+  border: 1px solid var(--line);
+  transition: .25s;
 }
-.primary { background:var(--blue); color:white; }
-.primary:hover { background:var(--navy); transform:translateY(-2px); }
-.secondary { border:1px solid #cbd5e1; color:var(--navy); background:white; }
-.secondary:hover { border-color:var(--blue); color:var(--blue); }
-.photo-wrap { display:flex; justify-content:center; }
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.primary {
+  background: var(--navy);
+  color: white;
+  border-color: var(--navy);
+}
+
+.primary:hover { background: var(--blue); }
+
 .photo {
-  width:270px; height:320px; object-fit:cover;
-  object-position:center top; border-radius:16px;
-  border:6px solid white;
-  box-shadow:0 18px 50px rgba(16,33,59,.15);
+  width: 255px;
+  height: 300px;
+  border-radius: 22px;
+  background: #eaf3ff;
+  border: 7px solid white;
+  box-shadow: 0 20px 50px #142b4a25;
+  margin: auto;
+  overflow: hidden;
 }
-section { padding:78px 0; }
-section.soft { background:var(--light); }
-.section-head { margin-bottom:32px; }
-.section-head h2 {
-  color:var(--navy); font-size:32px; margin-top:7px;
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
-.section-head p { color:var(--muted); margin-top:6px; }
-.about-grid {
-  display:grid; grid-template-columns:1.3fr .7fr; gap:35px;
+
+/* SECTIONS */
+
+section {
+  padding: 82px 0;
+  scroll-margin-top: 75px;
 }
-.about-text { color:var(--muted); }
-.info-card {
-  border:1px solid var(--border); background:white;
-  border-radius:12px; padding:22px;
+
+.soft { background: #f7f9fc; }
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--blue);
+  font-weight: 850;
 }
-.info-card h3 { color:var(--navy); margin-bottom:12px; }
-.info-card p { font-size:14px; color:var(--muted); margin:6px 0; }
-.skills-grid {
-  display:grid; grid-template-columns:repeat(3,1fr); gap:17px;
+
+.title {
+  font-size: 34px;
+  color: var(--navy);
+  margin: 6px 0 30px;
+  letter-spacing: -1px;
 }
-.skill-card {
-  padding:23px; background:white;
-  border:1px solid var(--border); border-radius:11px;
+
+.about {
+  max-width: 900px;
+  color: #526174;
+  margin-bottom: 25px;
 }
-.skill-icon {
-  font-size:23px; color:var(--blue); margin-bottom:10px;
+
+/* CARDS */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
 }
-.skill-card h3 { font-size:16px; color:var(--navy); }
-.skill-card p { font-size:13px; color:var(--muted); margin-top:7px; }
-.project-grid {
-  display:grid; grid-template-columns:repeat(2,1fr); gap:20px;
+
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 5px 20px #142b4a08;
+  transition: .25s;
 }
-.project-card {
-  background:white; border:1px solid var(--border);
-  padding:26px; border-radius:12px; transition:.2s;
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px #142b4a12;
+  border-color: #b8d5f7;
 }
-.project-card:hover {
-  transform:translateY(-4px);
-  box-shadow:0 12px 28px rgba(16,33,59,.08);
-  border-color:#b7cef5;
+
+.card h3 {
+  color: var(--navy);
+  font-size: 18px;
+  margin: 7px 0 10px;
 }
-.project-number { color:var(--blue); font-size:12px; font-weight:800; }
-.project-card h3 { color:var(--navy); font-size:20px; margin:9px 0; }
-.project-card p { color:var(--muted); font-size:14px; }
-.tags { display:flex; flex-wrap:wrap; gap:7px; margin-top:17px; }
+
+.card p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 7px 0;
+}
+
+.meta { font-size: 12px !important; }
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 12px;
+}
+
 .tag {
-  padding:5px 10px; background:#edf4ff; color:#3267b6;
-  border-radius:5px; font-size:11px; font-weight:700;
+  display: inline-block;
+  background: var(--pale);
+  color: #24588f;
+  border-radius: 25px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 700;
 }
-.timeline { border-left:2px solid #dbe6f5; padding-left:25px; }
-.timeline-item { position:relative; margin-bottom:26px; }
-.timeline-item:before {
-  content:""; position:absolute; left:-32px; top:7px;
-  width:12px; height:12px; border-radius:50%;
-  background:var(--blue); border:3px solid white;
+
+.project-label {
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 1.3px;
+  color: var(--blue);
+  text-transform: uppercase;
 }
-.timeline-item h3 { color:var(--navy); font-size:17px; }
-.timeline-item p { color:var(--muted); font-size:14px; }
-.cert-grid {
-  display:grid; grid-template-columns:repeat(2,1fr); gap:15px;
+
+.status {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 12px;
+  border-radius: 25px;
+  background: #e6f7ed;
+  color: #16804b;
+  font-size: 12px;
+  font-weight: 800;
 }
-.cert {
-  background:white; border:1px solid var(--border);
-  border-radius:10px; padding:20px;
+
+/* CONTACT */
+
+.contact {
+  background: linear-gradient(120deg,#142b4a,#214c7c);
+  color: white;
+  padding: 45px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px #142b4a20;
 }
-.cert h3 { color:var(--navy); font-size:15px; }
-.cert p { color:var(--muted); font-size:13px; margin-top:5px; }
-.contact-box {
-  background:var(--navy); color:white;
-  border-radius:15px; padding:40px;
-  display:flex; justify-content:space-between;
-  align-items:center; gap:25px; flex-wrap:wrap;
+
+.contact .title { color: white; }
+
+.contact p { color: #d7e4f3; }
+
+.contact a {
+  display: inline-block;
+  border: 1px solid #ffffff55;
+  border-radius: 9px;
+  padding: 10px 16px;
+  margin: 12px 7px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  transition: .2s;
 }
-.contact-box h2 { font-size:28px; }
-.contact-box p { color:#cbd5e1; margin-top:8px; }
+
+.contact a:hover {
+  background: white;
+  color: var(--navy);
+}
+
 footer {
-  padding:25px 0; text-align:center;
-  font-size:13px; color:var(--muted);
+  text-align: center;
+  color: #8290a1;
+  font-size: 12px;
+  padding: 28px;
+  border-top: 1px solid var(--line);
 }
-.socials { display:flex; gap:15px; margin-top:15px; }
-.socials a { color:#cbd5e1; font-size:13px; }
-.socials a:hover { color:white; }
+
+/* RESPONSIVE DESIGN */
+
 @media(max-width:760px) {
-  .navlinks { display:none; }
-  .menu { display:block; font-size:13px; color:var(--blue); }
-  .hero { padding:65px 0; }
-  .hero-grid { grid-template-columns:1fr; gap:35px; }
-  .photo-wrap { grid-row:1; justify-content:flex-start; }
-  .photo { width:190px; height:225px; }
-  .skills-grid { grid-template-columns:repeat(2,1fr); }
-  .about-grid,.project-grid,.cert-grid { grid-template-columns:1fr; }
-  section { padding:58px 0; }
-  .contact-box { padding:28px; }
-}
-@media(max-width:420px) {
-  .skills-grid { grid-template-columns:1fr; }
+  .links {
+    display: none;
+  }
+
+  .heroGrid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .photo {
+    grid-row: 1;
+    width: 190px;
+    height: 225px;
+  }
+
+  .intro { margin-left: auto; margin-right: auto; }
+
+  .grid { grid-template-columns: 1fr; }
+
+  .hero { padding: 55px 0; }
+
+  section { padding: 60px 0; }
+
+  .title { font-size: 29px; }
+
+  .contact { padding: 28px; }
 }
 </style>
 </head>
 
 <body>
+
 <header>
   <div class="wrap">
     <nav>
-      <a class="brand" href="#home">SATVIKA<span>.</span></a>
-      <div class="navlinks">
+      <a class="brand" href="#home">SATVIKA TUMULA</a>
+
+      <div class="links">
         <a href="#about">About</a>
-        <a href="#education">Education</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#certifications">Certifications</a>
+        <a href="#achievements">Achievements</a>
         <a href="#contact">Contact</a>
       </div>
-      <a class="menu" href="#contact">Let's Connect ↗</a>
     </nav>
   </div>
 </header>
 
 <main>
+
+<!-- HOME -->
+
 <section class="hero" id="home">
-  <div class="wrap hero-grid">
+  <div class="wrap heroGrid">
+
     <div>
-      <div class="eyebrow">Welcome to my portfolio</div>
-      <h1>I'm <span>Satvika</span><br>Tumula.</h1>
-      <div class="role">AI & Machine Learning Student</div>
+      <span class="pill">Open to Hackathons, Team Projects & Collaboration</span>
+
+      <h1>Tumula<br><span>Satvika</span></h1>
+
+      <div class="role">
+        AI & Machine Learning Student | Technology Enthusiast
+      </div>
+
       <p class="intro">
         I am a B.Tech CSE (AI & ML) student passionate about
         Artificial Intelligence, Machine Learning and building
-        practical technology solutions. I enjoy exploring emerging
-        technologies and collaborating on meaningful projects.
+        practical technology solutions. I enjoy exploring
+        emerging technologies and collaborating on meaningful projects.
       </p>
-      <div class="actions">
-        <a class="btn primary" href="#projects">Explore Projects ↗</a>
-        <a class="btn secondary" href="Satvika-Resume.pdf" download>Download Resume ↓</a>
-      </div>
+
+      <a class="btn primary" href="#projects">Explore My Projects ↓</a>
+
+      <a class="btn" href="Satvika-Resume.pdf" download>
+        Download Resume ↓
+      </a>
+
+      <a class="btn" href="#contact">Contact Me</a>
     </div>
-    <div class="photo-wrap">
-      <img class="photo" src="Profile.jpg.jpeg"
-           alt="Satvika Tumula profile photograph">
+
+    <div class="photo">
+      <img src="Profile.jpg.jpeg"
+           alt="Tumula Satvika"
+           onerror="this.parentElement.innerHTML='Upload your profile image with the correct filename'">
     </div>
+
   </div>
 </section>
+
+<!-- ABOUT -->
 
 <section id="about">
   <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Introduction</div>
-      <h2>About Me</h2>
-      <p>A little about my academic and technical journey.</p>
-    </div>
-    <div class="about-grid">
-      <p class="about-text">
-        I am pursuing B.Tech in Computer Science and Engineering,
-        specializing in Artificial Intelligence and Machine Learning
-        at Aditya Institute of Technology and Management (AITAM),
-        Tekkali. My interests include AI, Machine Learning,
-        Deep Learning, Natural Language Processing and Agentic AI.
-        I enjoy learning new technologies and applying my knowledge
-        to practical projects.
-      </p>
-      <div class="info-card">
-        <h3>Areas of Interest</h3>
-        <p>Artificial Intelligence</p>
-        <p>Machine Learning & Deep Learning</p>
-        <p>Natural Language Processing</p>
-        <p>Agentic AI</p>
+
+    <div class="eyebrow">01 / A Little Introduction</div>
+    <h2 class="title">About Me</h2>
+
+    <p class="about">
+      I am pursuing B.Tech in Computer Science and Engineering,
+      specializing in Artificial Intelligence and Machine Learning,
+      at Aditya Institute of Technology and Management (AITAM), Tekkali.
+      My interests include AI, Machine Learning, Deep Learning,
+      Natural Language Processing, Agentic AI, ServiceNow and IoT.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>B.Tech CSE (AI & ML)</h3>
+        <p>AITAM, Tekkali · 2023–2027</p>
+        <p><b>CGPA: 7.97</b></p>
       </div>
+
+      <div class="card">
+        <h3>Previous Education</h3>
+        <p>Intermediate MPC – Samskara Bharathi Junior College, Sompeta · 7.08 CGPA</p>
+        <p>SSC – AP Model School, Sompeta · 9.8 CGPA</p>
+      </div>
+
     </div>
   </div>
 </section>
 
-<section class="soft" id="education">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Academic background</div>
-      <h2>Education</h2>
-    </div>
-    <div class="timeline">
-      <div class="timeline-item">
-        <h3>B.Tech – CSE (Artificial Intelligence & Machine Learning)</h3>
-        <p>Aditya Institute of Technology and Management (AITAM), Tekkali</p>
-        <p>2023 – Present</p>
-      </div>
-      <div class="timeline-item">
-        <h3>Intermediate – MPC</h3>
-        <p>Samskara Bharathi Junior College, Sompeta</p>
-      </div>
-      <div class="timeline-item">
-        <h3>School Education</h3>
-        <p>AP Model School, Sompeta</p>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- TECHNICAL SKILLS -->
 
-<section id="skills">
+<section class="soft" id="skills">
   <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">My capabilities</div>
-      <h2>Technical Skills</h2>
-      <p>Technologies and tools I have worked with.</p>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <div class="skill-icon">⌨</div>
+
+    <div class="eyebrow">02 / What I Work With</div>
+    <h2 class="title">Technical Skills</h2>
+
+    <div class="grid">
+
+      <div class="card">
         <h3>Programming</h3>
-        <p>Python, Java, SQL</p>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">Java</span>
+          <span class="tag">JavaScript</span>
+        </div>
       </div>
-      <div class="skill-card">
-        <div class="skill-icon">◈</div>
-        <h3>AI & Machine Learning</h3>
-        <p>Machine Learning, Deep Learning, Scikit-learn</p>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">◎</div>
-        <h3>Deep Learning</h3>
-        <p>TensorFlow, Keras, PyTorch</p>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">✧</div>
-        <h3>NLP</h3>
-        <p>NLTK, spaCy, Word2Vec, GloVe</p>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">⌘</div>
-        <h3>Tools & Platforms</h3>
-        <p>GitHub, Arduino IDE, Blynk, Firebase</p>
-      </div>
-      <div class="skill-card">
-        <div class="skill-icon">◇</div>
-        <h3>Emerging Technologies</h3>
-        <p>Agentic AI, IoT, LLM concepts</p>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section class="soft" id="projects">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Selected work</div>
-      <h2>Projects</h2>
-      <p>Practical applications and academic projects.</p>
-    </div>
-    <div class="project-grid">
-      <article class="project-card">
-        <div class="project-number">PROJECT 01</div>
-        <h3>MedExplain AI</h3>
-        <p>
-          An AI-powered explainable clinical decision support
-          and patient-centric health summarization project
-          focused on making healthcare information easier to understand.
-        </p>
+      <div class="card">
+        <h3>AI & Machine Learning</h3>
         <div class="tags">
-          <span class="tag">Artificial Intelligence</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Deep Learning</span>
           <span class="tag">NLP</span>
-          <span class="tag">Explainable AI</span>
+          <span class="tag">TensorFlow</span>
         </div>
-      </article>
-      <article class="project-card">
-        <div class="project-number">PROJECT 02</div>
-        <h3>Vehicle Accident Detection – SafeRoute</h3>
-        <p>
-          An accident detection and reporting system designed
-          to communicate emergency information in remote areas
-          using wireless communication and location tracking.
-        </p>
+      </div>
+
+      <div class="card">
+        <h3>ServiceNow</h3>
         <div class="tags">
-          <span class="tag">LoRa</span>
-          <span class="tag">GPS</span>
-          <span class="tag">IoT</span>
+          <span class="tag">Service Catalog</span>
+          <span class="tag">Flow Designer</span>
+          <span class="tag">Service Portal</span>
+          <span class="tag">ITSM</span>
         </div>
-      </article>
-      <article class="project-card">
-        <div class="project-number">PROJECT 03</div>
-        <h3>Gas Leakage Detection System</h3>
-        <p>
-          An ESP32-based IoT project designed to detect gas
-          leakage and provide alerts through a connected
-          monitoring application.
-        </p>
+      </div>
+
+      <div class="card">
+        <h3>Development & Tools</h3>
         <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">DevOps fundamentals</span>
+          <span class="tag">Arduino IDE</span>
           <span class="tag">ESP32</span>
           <span class="tag">Blynk</span>
-          <span class="tag">IoT</span>
         </div>
-      </article>
+      </div>
+
     </div>
   </div>
 </section>
 
-<section id="experience">
+<!-- PROJECTS -->
+
+<section id="projects">
   <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Practical exposure</div>
-      <h2>Experience & Activities</h2>
-    </div>
-    <div class="timeline">
-      <div class="timeline-item">
-        <h3>ServiceNow Community Internship</h3>
-        <p>Exposure to ServiceNow platform, Service Catalog,
-        Flow Designer and IT Service Management concepts.</p>
+
+    <div class="eyebrow">03 / Selected Work</div>
+    <h2 class="title">Projects</h2>
+
+    <div class="grid">
+
+      <!-- MEDEXPLAIN AI -->
+
+      <div class="card">
+        <span class="project-label">AI · Healthcare</span>
+        <h3>MedExplain AI</h3>
+
+        <p>
+          AI-powered explainable clinical decision support
+          and patient-centric health summarization.
+        </p>
+
+        <p class="meta">
+          Focus: Explainable AI · Healthcare Information · Summarization
+        </p>
       </div>
-      <div class="timeline-item">
-        <h3>Cultural Coordinator – Go-Karting Event</h3>
-        <p>Supported event coordination and team activities.</p>
+
+      <!-- CARELOOP 360 -->
+
+      <div class="card">
+        <span class="project-label">Healthcare · Hackathon Project</span>
+
+        <h3>✦ CareLoop 360</h3>
+
+        <p><b>Care · Connect · Coordinate</b></p>
+
+        <p>
+          A healthcare platform concept designed to connect
+          people with care services. The planned experience
+          includes human and animal care pathways, doctor
+          consultations, appointments, lab tests, home visits
+          and medicine requests.
+        </p>
+
+        <p class="meta">
+          Healthcare · Web Application · Team Project
+        </p>
+
+        <span class="status">● Project in Development</span>
+
+        <p class="meta">
+          Details and technology stack will be updated
+          as implementation progresses.
+        </p>
       </div>
-      <div class="timeline-item">
-        <h3>Hackathons & Technical Workshops</h3>
-        <p>Participated in technical learning activities,
-        hackathons and workshops.</p>
+
+      <!-- EMPLOYEE ID CARD -->
+
+      <div class="card">
+        <span class="project-label">ServiceNow · Automation</span>
+
+        <h3>Employee ID Card Request Management</h3>
+
+        <p>
+          Developed a ServiceNow application for employees
+          to submit and track ID card requests through the
+          Service Portal. Created catalog variables,
+          approval automation using Flow Designer and
+          email notifications for request-status updates.
+        </p>
+
+        <p class="meta">
+          ServiceNow · Service Catalog · Flow Designer ·
+          Service Portal · JavaScript
+        </p>
       </div>
+
+      <!-- GAS LEAKAGE -->
+
+      <div class="card">
+        <span class="project-label">IoT · Embedded Systems</span>
+
+        <h3>Gas Leakage Detection System</h3>
+
+        <p>
+          ESP32-based gas leakage monitoring and alert
+          system using Blynk.
+        </p>
+
+        <p class="meta">
+          ESP32 · Gas Sensor · Blynk
+        </p>
+      </div>
+
     </div>
   </div>
 </section>
 
-<section class="soft" id="certifications">
+<!-- EXPERIENCE -->
+
+<section class="soft" id="experience">
   <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Learning & development</div>
-      <h2>Certifications</h2>
+
+    <div class="eyebrow">04 / Practical Exposure</div>
+    <h2 class="title">Experience</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>ServiceNow Trainee – Global Certification Program</h3>
+
+        <p class="meta">AITAM · 2026</p>
+
+        <p>
+          Practical learning in ServiceNow and ITSM,
+          including Incident, Problem and Change Management.
+          Exposure to applications, forms, tables, workflows,
+          roles, groups and basic JavaScript customization.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Community Internship</h3>
+
+        <p class="meta">27 April – 25 May 2025</p>
+
+        <p>
+          Engaged with local households on sanitation,
+          water supply, education and livelihood concerns;
+          strengthened communication, teamwork and
+          problem-solving skills.
+        </p>
+      </div>
+
     </div>
-    <div class="cert-grid">
-      <div class="cert">
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+  <div class="wrap">
+
+    <div class="eyebrow">05 / Credentials</div>
+    <h2 class="title">Certifications</h2>
+
+    <div class="grid">
+
+      <div class="card">
         <h3>ServiceNow Certified System Administrator (CSA)</h3>
-        <p>ServiceNow</p>
+        <p>Global Certification</p>
       </div>
-      <div class="cert">
+
+      <div class="card">
         <h3>ServiceNow Certified Application Developer (CAD)</h3>
-        <p>ServiceNow</p>
+        <p>Global Certification</p>
       </div>
-      <div class="cert">
-        <h3>Deep Learning with Natural Language Processing</h3>
-        <p>NPTEL · 66%</p>
+
+      <div class="card">
+        <h3>NPTEL – Deep Learning with Natural Language Processing</h3>
+        <p>66%</p>
       </div>
+
+      <div class="card">
+        <h3>Avishkaar National Level Hackathon</h3>
+        <p>Certificate of Participation</p>
+      </div>
+
     </div>
   </div>
 </section>
 
-<section id="achievements">
+<!-- ACHIEVEMENTS -->
+
+<section class="soft" id="achievements">
   <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Recognition</div>
-      <h2>Achievements</h2>
+
+    <div class="eyebrow">06 / Recognition & Activities</div>
+    <h2 class="title">Achievements</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Guinness World Records – Certificate of Participation</h3>
+
+        <p>
+          Participated in the Largest Kuchipudi Dance Lesson,
+          featuring 1,183 participants, organized by
+          Thyagayya Charitable Trust (India), Chennai,
+          on 2 February 2020.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Runner-up – AITAM Short Film Competition</h3>
+      </div>
+
+      <div class="card">
+        <h3>Cultural Coordinator – Go-Karting Event</h3>
+      </div>
+
+      <div class="card">
+        <h3>Hackathons & Workshops</h3>
+
+        <p>
+          Technovision Hackathon (GVP College),
+          Salesforce Workshop, Arduino & IoT Workshop.
+        </p>
+      </div>
+
     </div>
-    <div class="info-card">
-      <h3>Short Film Competition – Runner Up</h3>
-      <p>Recognized for participation and performance in a short film competition at AITAM.</p>
+
+    <p class="meta" style="margin-top:20px">
+      Languages: English · Telugu
+    </p>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+  <div class="wrap">
+
+    <div class="contact">
+
+      <div class="eyebrow" style="color:#9bcaff">
+        07 / Let's Connect
+      </div>
+
+      <h2 class="title">Contact Me</h2>
+
+      <p>
+        Open to connecting with hackathon teams, mentors
+        and people working on interesting technology projects.
+      </p>
+
+      <a href="mailto:satvikatumula06@gmail.com">✉ Email</a>
+
+      <a href="tel:+919346718213">☎ Phone</a>
+
+      <a href="https://github.com/satvikatumula" target="_blank">
+        GitHub ↗
+      </a>
+
+      <a href="https://www.linkedin.com/in/satvika-tumula-255280375/"
+         target="_blank">
+        LinkedIn ↗
+      </a>
+
     </div>
   </div>
 </section>
 
-<section class="soft" id="contact">
-  <div class="wrap">
-    <div class="contact-box">
-      <div>
-        <div class="eyebrow" style="color:#8db7ff">Get in touch</div>
-        <h2>Let's Connect.</h2>
-        <p>Open to learning opportunities, collaborations and meaningful projects.</p>
-        <div class="socials">
-          <a href="https://github.com/satvikatumula" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/satvika-tumula-255280375/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        </div>
-      </div>
-      <a class="btn primary" href="https://www.linkedin.com/in/satvika-tumula-255280375/" target="_blank" rel="noopener">Contact Me ↗</a>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer>
-  <div class="wrap">
-    © 2026 Satvika Tumula · Personal Portfolio
-  </div>
+  © 2026 Tumula Satvika · Personal Portfolio
 </footer>
+
 </body>
 </html>
